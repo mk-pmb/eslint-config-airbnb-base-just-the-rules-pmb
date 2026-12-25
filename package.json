@@ -1,5 +1,5 @@
 { "name": "eslint-config-airbnb-base-just-the-rules-pmb",
-  "version": "0.0.0",
+  "version": "15.0.2612252200",
   "description": "All the rule decisions from eslint-config-airbnb-base, but with dependencies drastically simplified.",
   "keywords": [],
 
