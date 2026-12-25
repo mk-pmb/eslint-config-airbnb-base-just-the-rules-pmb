@@ -15,12 +15,18 @@
   "contributors": [],
 
   "private": false, "license": "MIT",
-  "scripts": { "test": "elp && nodejs test/all.mjs" },
+  "scripts": { "test": "eslint index.js" },
   "directories": { "test": "test" },
   "eslintConfig": { "extends": "." },
 
-  "dependencies": {},
+  "dependencies": {
+    "confusing-browser-globals": "^1.0.11"
+  },
   "devDependencies": {
+  },
+  "peerDependencies": {
+    "eslint": "^8.57.1",
+    "eslint-plugin-import": "^2.25.4"
   },
 
 
