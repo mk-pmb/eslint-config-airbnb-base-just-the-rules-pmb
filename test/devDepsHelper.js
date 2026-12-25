@@ -2,4 +2,6 @@
 // somewhat hidden.
 'use strict';
 
+require('eslint');
+
 require('eslint-plugin-import');
